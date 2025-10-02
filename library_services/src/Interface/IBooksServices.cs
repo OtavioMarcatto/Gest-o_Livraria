@@ -5,5 +5,5 @@ namespace library_services.src.Interface;
 
 public interface IBooksServices
 {
-    Task<Book> Listbooks();
+    Task<List<Book>> Listbooks();
 }

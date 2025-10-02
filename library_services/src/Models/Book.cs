@@ -11,5 +11,4 @@ public class Book
     public string? GenderName { get; set; }
     public required double Price { get; set; }
     public int? Quantity { get; set; }
-    public GenderTypes? Gender { get; set; }
 }
